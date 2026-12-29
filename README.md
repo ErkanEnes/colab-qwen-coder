@@ -1,5 +1,7 @@
 # Colab Qwen Coder
 
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/ErkanEnes/colab-qwen-coder/blob/main/colab-qwen-coder.ipynb)
+
 Run open-weight **Qwen** coding models on **Google Colab** GPUs (`L4`, `A100`, `G4`, or `T4`) using prebuilt **`llama.cpp` (CUDA)** + a **Cloudflare Quick Tunnel**, and connect directly to **Aider** in your local VS Code or terminal. Your source code stays strictly on your own machine.
 
 ## Features
@@ -107,4 +109,6 @@ C:\path\to\colab-qwen-coder\scripts\start-aider-colab.bat <URL> <API_KEY>
 
 ## License
 
-[MIT](LICENSE)
+[PolyForm Noncommercial License 1.0.0](LICENSE) — free for personal, educational, and noncommercial use; commercial use and commercial redistribution are not permitted.
+
+Required Notice: Copyright (c) 2026 ErkanEnes (https://github.com/ErkanEnes/colab-qwen-coder)
